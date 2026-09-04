@@ -133,6 +133,9 @@ document.addEventListener('DOMContentLoaded', () => {
       const originalText = button ? button.innerHTML : '';
       const isAr = document.documentElement.lang === 'ar' || document.documentElement.dir === 'rtl';
 
+      let errorEl = form.querySelector('.form-error');
+      if (errorEl) errorEl.style.display = 'none';
+
       if (button) {
         button.disabled = true;
         button.textContent = isAr ? 'جارٍ الإرسال…' : 'Sending…';
@@ -151,11 +154,16 @@ document.addEventListener('DOMContentLoaded', () => {
         form.classList.add('success');
         form.reset();
       } catch (error) {
-        alert(
-          isAr
-            ? 'تعذر إرسال الطلب حالياً. يرجى التواصل معنا مباشرة عبر واتساب.'
-            : 'We could not send your request right now. Please contact us directly on WhatsApp.'
-        );
+        if (!errorEl) {
+          errorEl = document.createElement('div');
+          errorEl.className = 'form-error';
+          errorEl.setAttribute('role', 'alert');
+          form.appendChild(errorEl);
+        }
+        errorEl.textContent = isAr
+          ? 'تعذر إرسال الطلب حالياً. يرجى التواصل معنا مباشرة عبر واتساب.'
+          : 'We could not send your request right now. Please contact us directly on WhatsApp.';
+        errorEl.style.display = 'block';
       } finally {
         if (button) {
           button.disabled = false;
