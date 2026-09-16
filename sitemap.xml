@@ -2,36 +2,42 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://vatan-tech.com/</loc>
+    <lastmod>2026-09-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://vatan-tech.com/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://vatan-tech.com/ar/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://vatan-tech.com/" />
   </url>
   <url>
     <loc>https://vatan-tech.com/ar/</loc>
+    <lastmod>2026-09-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://vatan-tech.com/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://vatan-tech.com/ar/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://vatan-tech.com/" />
   </url>
   <url>
     <loc>https://vatan-tech.com/privacy-policy.html</loc>
+    <lastmod>2026-09-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://vatan-tech.com/privacy-policy.html" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://vatan-tech.com/ar/privacy-policy.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://vatan-tech.com/privacy-policy.html" />
   </url>
   <url>
     <loc>https://vatan-tech.com/ar/privacy-policy.html</loc>
+    <lastmod>2026-09-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://vatan-tech.com/privacy-policy.html" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://vatan-tech.com/ar/privacy-policy.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://vatan-tech.com/privacy-policy.html" />
   </url>
   <url>
     <loc>https://vatan-tech.com/terms.html</loc>
+    <lastmod>2026-09-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://vatan-tech.com/terms.html" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://vatan-tech.com/ar/terms.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://vatan-tech.com/terms.html" />
   </url>
   <url>
     <loc>https://vatan-tech.com/ar/terms.html</loc>
+    <lastmod>2026-09-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://vatan-tech.com/terms.html" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://vatan-tech.com/ar/terms.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://vatan-tech.com/terms.html" />

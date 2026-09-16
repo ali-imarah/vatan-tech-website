@@ -8,6 +8,7 @@ document.addEventListener('DOMContentLoaded', () => {
   if (document.readyState === 'complete') {
     document.body.classList.add('loaded');
   }
+  setTimeout(() => document.body.classList.add('loaded'), 1200);
 
   // Auto copyright year
   const yearEl = $('#year');
@@ -199,8 +200,12 @@ document.addEventListener('DOMContentLoaded', () => {
       if (window.innerWidth <= 620) {
         const direction = isRtl ? 1 : -1;
         track.style.transform = `translateX(${direction * slide * 100}%)`;
+        if (nextBtn) nextBtn.style.display = '';
+        if (prevBtn) prevBtn.style.display = '';
       } else {
         track.style.transform = 'none';
+        if (nextBtn) nextBtn.style.display = 'none';
+        if (prevBtn) prevBtn.style.display = 'none';
       }
       dots.forEach((d, i) => d.classList.toggle('active', i === slide));
     }
