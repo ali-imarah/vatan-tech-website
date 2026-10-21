@@ -1,4 +1,4 @@
-document.addEventListener('DOMContentLoaded', () => {
+﻿document.addEventListener('DOMContentLoaded', () => {
 const $ = s => document.querySelector(s);
 const $$ = s => document.querySelectorAll(s);
 window.addEventListener('load', () => document.body.classList.add('loaded'));
@@ -127,6 +127,14 @@ body: data
 if (!response.ok) throw new Error('Email delivery failed');
 form.classList.add('success');
 form.reset();
+// ✅ GA4 Conversion Event — Form Submission
+if (typeof gtag === 'function') {
+gtag('event', 'generate_lead', {
+event_category: 'Contact Form',
+event_label: 'Free Consultation Request',
+value: 1
+});
+}
 } catch (error) {
 if (!errorEl) {
 errorEl = document.createElement('div');
@@ -146,7 +154,25 @@ button.innerHTML = originalText;
 }
 });
 }
-$$('.ripple').forEach(btn => {
+$$
+// ✅ GA4 Event — WhatsApp Float Button Click
+const whatsappBtn = $('.whatsapp-float');
+if (whatsappBtn) {
+whatsappBtn.addEventListener('click', () => {
+if (typeof gtag === 'function') {
+gtag('event', 'whatsapp_click', { event_category: 'Engagement', event_label: 'WhatsApp Float Button' });
+}
+});
+}
+// ✅ GA4 Event — CTA Buttons
+$('a.btn[href="#contact"], a.btn[href*="contact"]').forEach(btn => {
+btn.addEventListener('click', () => {
+if (typeof gtag === 'function') {
+gtag('event', 'cta_click', { event_category: 'CTA', event_label: btn.textContent.trim().substring(0, 50) });
+}
+});
+});
+('.ripple').forEach(btn => {
 btn.addEventListener('pointerdown', e => {
 const rect = btn.getBoundingClientRect();
 btn.style.setProperty('--x', `${e.clientX - rect.left}px`);
