@@ -1,4 +1,4 @@
-﻿document.addEventListener('DOMContentLoaded', () => {
+document.addEventListener('DOMContentLoaded', () => {
 const $ = s => document.querySelector(s);
 const $$ = s => document.querySelectorAll(s);
 window.addEventListener('load', () => document.body.classList.add('loaded'));
@@ -119,12 +119,19 @@ button.textContent = isAr ? 'جارٍ الإرسال…' : 'Sending…';
 try {
 const data = new FormData(form);
 data.append('_subject', 'New consultation request — Vatan-Tech Solutions');
+const controller = new AbortController();
+const timeoutId = setTimeout(() => controller.abort(), 15000);
 const response = await fetch('https://formsubmit.co/ajax/info@vatan-tech.com', {
 method: 'POST',
 headers: { Accept: 'application/json' },
-body: data
+body: data,
+signal: controller.signal
 });
-if (!response.ok) throw new Error('Email delivery failed');
+clearTimeout(timeoutId);
+const result = await response.json().catch(() => null);
+if (!response.ok || (result && result.success === 'false')) {
+throw new Error((result && result.message) || 'Email delivery failed');
+}
 form.classList.add('success');
 form.reset();
 // ✅ GA4 Conversion Event — Form Submission
@@ -154,7 +161,6 @@ button.innerHTML = originalText;
 }
 });
 }
-$$
 // ✅ GA4 Event — WhatsApp Float Button Click
 const whatsappBtn = $('.whatsapp-float');
 if (whatsappBtn) {
@@ -165,14 +171,14 @@ gtag('event', 'whatsapp_click', { event_category: 'Engagement', event_label: 'Wh
 });
 }
 // ✅ GA4 Event — CTA Buttons
-$('a.btn[href="#contact"], a.btn[href*="contact"]').forEach(btn => {
+$$('a.btn[href="#contact"], a.btn[href*="contact"], a.btn[href="#get-started"]').forEach(btn => {
 btn.addEventListener('click', () => {
 if (typeof gtag === 'function') {
 gtag('event', 'cta_click', { event_category: 'CTA', event_label: btn.textContent.trim().substring(0, 50) });
 }
 });
 });
-('.ripple').forEach(btn => {
+$$('.ripple').forEach(btn => {
 btn.addEventListener('pointerdown', e => {
 const rect = btn.getBoundingClientRect();
 btn.style.setProperty('--x', `${e.clientX - rect.left}px`);
