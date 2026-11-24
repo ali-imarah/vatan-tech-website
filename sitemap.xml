@@ -37,6 +37,42 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://vatan-tech.com/zoho-crm-implementation" />
   </url>
   <url>
+    <loc>https://vatan-tech.com/blog/</loc>
+    <lastmod>2026-11-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vatan-tech.com/blog/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vatan-tech.com/ar/blog/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vatan-tech.com/blog/" />
+  </url>
+  <url>
+    <loc>https://vatan-tech.com/ar/blog/</loc>
+    <lastmod>2026-11-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vatan-tech.com/blog/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vatan-tech.com/ar/blog/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vatan-tech.com/blog/" />
+  </url>
+  <url>
+    <loc>https://vatan-tech.com/blog/zoho-crm-implementation-guide</loc>
+    <lastmod>2026-11-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vatan-tech.com/blog/zoho-crm-implementation-guide" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vatan-tech.com/ar/blog/zoho-crm-implementation-guide" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vatan-tech.com/blog/zoho-crm-implementation-guide" />
+  </url>
+  <url>
+    <loc>https://vatan-tech.com/ar/blog/zoho-crm-implementation-guide</loc>
+    <lastmod>2026-11-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vatan-tech.com/blog/zoho-crm-implementation-guide" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vatan-tech.com/ar/blog/zoho-crm-implementation-guide" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vatan-tech.com/blog/zoho-crm-implementation-guide" />
+  </url>
+  <url>
     <loc>https://vatan-tech.com/privacy-policy.html</loc>
     <lastmod>2026-09-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://vatan-tech.com/privacy-policy.html" />
