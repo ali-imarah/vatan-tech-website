@@ -101,7 +101,7 @@ if (form) {
 form.addEventListener('submit', async e => {
 e.preventDefault();
 let valid = true;
-$$('[required]', form).forEach(input => {
+form.querySelectorAll('[required]').forEach(input => {
 const isValid = input.checkValidity();
 input.style.borderColor = isValid ? '' : '#ef4444';
 if (!isValid) valid = false;
