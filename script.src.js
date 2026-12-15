@@ -122,7 +122,7 @@ document.addEventListener('DOMContentLoaded', () => {
     form.addEventListener('submit', async e => {
       e.preventDefault();
       let valid = true;
-      $$('[required]', form).forEach(input => {
+      form.querySelectorAll('[required]').forEach(input => {
         const isValid = input.checkValidity();
         input.style.borderColor = isValid ? '' : '#ef4444';
         if (!isValid) valid = false;
@@ -145,15 +145,29 @@ document.addEventListener('DOMContentLoaded', () => {
       try {
         const data = new FormData(form);
         data.append('_subject', 'New consultation request — Vatan-Tech Solutions');
+        const controller = new AbortController();
+        const timeoutId = setTimeout(() => controller.abort(), 15000);
         const response = await fetch('https://formsubmit.co/ajax/info@vatan-tech.com', {
           method: 'POST',
           headers: { Accept: 'application/json' },
-          body: data
+          body: data,
+          signal: controller.signal
         });
-
-        if (!response.ok) throw new Error('Email delivery failed');
+        clearTimeout(timeoutId);
+        const result = await response.json().catch(() => null);
+        if (!response.ok || (result && result.success === 'false')) {
+          throw new Error((result && result.message) || 'Email delivery failed');
+        }
         form.classList.add('success');
         form.reset();
+        // GA4 conversion event — form submission
+        if (typeof gtag === 'function') {
+          gtag('event', 'generate_lead', {
+            event_category: 'Contact Form',
+            event_label: 'Free Consultation Request',
+            value: 1
+          });
+        }
       } catch (error) {
         if (!errorEl) {
           errorEl = document.createElement('div');
@@ -173,6 +187,30 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     });
   }
+
+  // GA4 engagement events
+  const whatsappBtn = $('.whatsapp-float');
+  if (whatsappBtn) {
+    whatsappBtn.addEventListener('click', () => {
+      if (typeof gtag === 'function') {
+        gtag('event', 'whatsapp_click', {
+          event_category: 'Engagement',
+          event_label: 'WhatsApp Float Button'
+        });
+      }
+    });
+  }
+
+  $('a.btn[href="#contact"], a.btn[href*="contact"], a.btn[href="#get-started"]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      if (typeof gtag === 'function') {
+        gtag('event', 'cta_click', {
+          event_category: 'CTA',
+          event_label: btn.textContent.trim().substring(0, 50)
+        });
+      }
+    });
+  });
 
   // Button Ripple Effect
   $$('.ripple').forEach(btn => {
