@@ -143,19 +143,19 @@ document.addEventListener('DOMContentLoaded', () => {
       }
 
       try {
-        const data = new FormData(form);
-        data.append('_subject', 'New consultation request — Vatan-Tech Solutions');
+        const payload = Object.fromEntries(new FormData(form).entries());
+        payload._subject = 'New consultation request — Vatan-Tech Solutions';
         const controller = new AbortController();
         const timeoutId = setTimeout(() => controller.abort(), 15000);
         const response = await fetch('https://formsubmit.co/ajax/info@vatan-tech.com', {
           method: 'POST',
-          headers: { Accept: 'application/json' },
-          body: data,
+          headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+          body: JSON.stringify(payload),
           signal: controller.signal
         });
         clearTimeout(timeoutId);
         const result = await response.json().catch(() => null);
-        if (!response.ok || (result && result.success === 'false')) {
+        if (!response.ok || !result || !(result.success === true || result.success === 'true')) {
           throw new Error((result && result.message) || 'Email delivery failed');
         }
         form.classList.add('success');
@@ -169,6 +169,7 @@ document.addEventListener('DOMContentLoaded', () => {
           });
         }
       } catch (error) {
+        console.error('Contact form submission failed:', error.message);
         if (!errorEl) {
           errorEl = document.createElement('div');
           errorEl.className = 'form-error';
