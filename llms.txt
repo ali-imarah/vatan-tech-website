@@ -1,0 +1,21 @@
+# Vatan-Tech Solutions
+
+> Vatan-Tech Solutions provides Zoho CRM implementation, workflow automation, and Zoho integrations for growing companies. Content is available in English and Arabic.
+
+## Services
+- [Zoho CRM Implementation (EN)](https://vatan-tech.com/zoho-crm-implementation): Pipelines, workflow automation, data migration, and team onboarding.
+- [تنفيذ Zoho CRM (AR)](https://vatan-tech.com/ar/zoho-crm-implementation): النسخة العربية من خدمة تنفيذ Zoho CRM.
+
+## Blog
+- [Blog index](https://vatan-tech.com/blog/): Practical guides on Zoho CRM and business automation.
+- [How to Implement Zoho CRM: 6-Step Guide](https://vatan-tech.com/blog/zoho-crm-implementation-guide)
+- [Zoho CRM Implementation Checklist](https://vatan-tech.com/blog/zoho-crm-implementation-checklist)
+- [Zoho Business Automation: 9 Approaches](https://vatan-tech.com/blog/zoho-automation-guide)
+- [Zoho CRM WhatsApp Integration Guide](https://vatan-tech.com/blog/zoho-crm-whatsapp-integration)
+- [المدونة العربية](https://vatan-tech.com/ar/blog/)
+
+## Optional
+- [Home (EN)](https://vatan-tech.com/)
+- [الرئيسية (AR)](https://vatan-tech.com/ar/)
+- [Privacy Policy](https://vatan-tech.com/privacy-policy.html)
+- [Terms of Service](https://vatan-tech.com/terms.html)
