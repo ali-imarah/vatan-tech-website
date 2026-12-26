@@ -17,5 +17,5 @@
 ## Optional
 - [Home (EN)](https://vatan-tech.com/)
 - [الرئيسية (AR)](https://vatan-tech.com/ar/)
-- [Privacy Policy](https://vatan-tech.com/privacy-policy.html)
-- [Terms of Service](https://vatan-tech.com/terms.html)
+- [Privacy Policy](https://vatan-tech.com/privacy-policy)
+- [Terms of Service](https://vatan-tech.com/terms)
