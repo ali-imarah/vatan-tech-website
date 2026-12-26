@@ -118,10 +118,12 @@ button.textContent = isAr ? 'جارٍ الإرسال…' : 'Sending…';
 }
 try {
 const payload = Object.fromEntries(new FormData(form).entries());
-payload._subject = 'New consultation request — Vatan-Tech Solutions';
+payload.access_key = '666c68e4-1a19-4c17-84e2-bf1a50c3728a';
+payload.subject = 'New consultation request — Vatan-Tech Solutions';
+payload.from_name = 'Vatan-Tech Website';
 const controller = new AbortController();
-const timeoutId = setTimeout(() => controller.abort(), 15000);
-const response = await fetch('https://formsubmit.co/ajax/info@vatan-tech.com', {
+const timeoutId = setTimeout(() => controller.abort(), 20000);
+const response = await fetch('https://api.web3forms.com/submit', {
 method: 'POST',
 headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
 body: JSON.stringify(payload),
