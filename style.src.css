@@ -1,7 +1,7 @@
 :root {
   --blue: #2563eb;
   --blue-hover: #1d56c9;
-  --green: #10b981;
+  --green: #047857;
   --dark: #111827;
   --slate: #4b5563;
   --light: #f8fafc;
@@ -600,7 +600,7 @@ h2 em {
 
 .logos p {
   text-align: center;
-  color: #98a2b3;
+  color: #5c677d;
   font-weight: 800;
   font-size: 11px;
   letter-spacing: 1.4px;
