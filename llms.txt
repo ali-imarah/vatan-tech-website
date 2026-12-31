@@ -8,6 +8,7 @@
 
 ## Blog
 - [Blog index](https://vatan-tech.com/blog/): Practical guides on Zoho CRM and business automation.
+- [Zoho CRM vs Odoo: Honest Comparison](https://vatan-tech.com/blog/zoho-crm-vs-odoo)
 - [Zoho CRM Implementation Cost & Pricing Guide](https://vatan-tech.com/blog/zoho-crm-implementation-cost)
 - [How to Implement Zoho CRM: 6-Step Guide](https://vatan-tech.com/blog/zoho-crm-implementation-guide)
 - [Zoho CRM Implementation Checklist](https://vatan-tech.com/blog/zoho-crm-implementation-checklist)
