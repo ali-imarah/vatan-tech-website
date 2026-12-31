@@ -30,17 +30,31 @@
   </url>
   <url>
     <loc>https://vatan-tech.com/blog/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://vatan-tech.com/blog/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://vatan-tech.com/ar/blog/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://vatan-tech.com/blog/" />
   </url>
   <url>
     <loc>https://vatan-tech.com/ar/blog/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://vatan-tech.com/blog/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://vatan-tech.com/ar/blog/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://vatan-tech.com/blog/" />
+  </url>
+  <url>
+    <loc>https://vatan-tech.com/blog/zoho-crm-vs-odoo</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vatan-tech.com/blog/zoho-crm-vs-odoo" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vatan-tech.com/ar/blog/zoho-crm-vs-odoo" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vatan-tech.com/blog/zoho-crm-vs-odoo" />
+  </url>
+  <url>
+    <loc>https://vatan-tech.com/ar/blog/zoho-crm-vs-odoo</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vatan-tech.com/blog/zoho-crm-vs-odoo" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vatan-tech.com/ar/blog/zoho-crm-vs-odoo" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vatan-tech.com/blog/zoho-crm-vs-odoo" />
   </url>
   <url>
     <loc>https://vatan-tech.com/blog/zoho-crm-implementation-cost</loc>
