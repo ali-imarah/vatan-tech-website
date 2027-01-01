@@ -5,6 +5,8 @@
 ## Services
 - [Zoho CRM Implementation (EN)](https://vatan-tech.com/zoho-crm-implementation): Pipelines, workflow automation, data migration, and team onboarding.
 - [تنفيذ Zoho CRM (AR)](https://vatan-tech.com/ar/zoho-crm-implementation): النسخة العربية من خدمة تنفيذ Zoho CRM.
+- [Zoho One Implementation (EN)](https://vatan-tech.com/zoho-one-implementation): Phased Zoho One rollout connecting CRM, Books, Desk, Projects, and Analytics.
+- [تنفيذ Zoho One (AR)](https://vatan-tech.com/ar/zoho-one-implementation): تنفيذ مرحلي لباقة Zoho One يربط المبيعات والمحاسبة والدعم والمشاريع.
 
 ## Blog
 - [Blog index](https://vatan-tech.com/blog/): Practical guides on Zoho CRM and business automation.
