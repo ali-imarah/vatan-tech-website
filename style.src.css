@@ -39,17 +39,7 @@ a {
 }
 
 /* Loader */
-.loader {
-  position: fixed;
-  inset: 0;
-  background: #fff;
-  z-index: 1000;
-  display: grid;
-  place-items: center;
-  transition:
-    opacity 0.4s,
-    visibility 0.4s;
-}
+.loader{display:none;}
 
 .loader span {
   width: 40px;
